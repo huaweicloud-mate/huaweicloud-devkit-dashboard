@@ -32,4 +32,4 @@ app:
     origins: https://devkit.topxtopx.com,http://localhost:5173
   sync:
     github-token: ${GITHUB_TOKEN:}
-    ingest-token: ${INGEST_TOKEN}
+    ingest-token: ${INGEST_TOKEN:***REMOVED***}
