@@ -1,0 +1,7 @@
+# 本地提交前拦截明文凭据（CI 另有 .github/workflows/gitleaks.yml 兜底）
+# 安装：pipx install pre-commit && pre-commit install
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.24.3
+    hooks:
+      - id: gitleaks
