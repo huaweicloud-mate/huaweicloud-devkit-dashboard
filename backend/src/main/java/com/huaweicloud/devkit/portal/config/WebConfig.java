@@ -10,7 +10,7 @@ public class WebConfig implements WebMvcConfigurer {
 
     private final String ingestToken;
 
-    public WebConfig(@Value("${app.sync.ingest-token:***REMOVED***}") String ingestToken) {
+    public WebConfig(@Value("${app.sync.ingest-token}") String ingestToken) {
         this.ingestToken = ingestToken;
     }
 

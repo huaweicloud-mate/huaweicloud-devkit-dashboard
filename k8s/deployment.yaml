@@ -54,8 +54,13 @@ spec:
                   name: app-secrets
                   key: GITHUB_TOKEN
                   optional: true
+            # ── 插件上报鉴权 token：无仓库默认值，缺失时后端启动失败（INGEST_TOKEN 必须由 Secret 注入）──
             - name: INGEST_TOKEN
-              value: ***REMOVED***
+              valueFrom:
+                secretKeyRef:
+                  name: app-secrets
+                  key: INGEST_TOKEN
+                  optional: true
           resources:
             requests:
               memory: "512Mi"
